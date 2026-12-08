@@ -38,7 +38,7 @@ copyright:
   brief: All rights reserved.
   verbose: "Unless otherwise noted, original posts on this site are © Purged. All rights reserved."
 
-meta: 'Using the :THEME theme for :PLATFORM.&nbsp;&nbsp;&nbsp;<a href="https://app.pagescms.org/" aria-label="Open Pages CMS">π</a>'
+meta: 'Using the :THEME theme for :PLATFORM.&nbsp;&nbsp;&nbsp;<a href="https://app.pagescms.org/" target="_blank" rel="noopener noreferrer" aria-label="Open Pages CMS">π</a>'
 
 not_found:
   statement: Sorry, we've misplaced that URL or it's pointing to something that doesn't exist.
