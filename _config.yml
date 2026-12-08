@@ -38,6 +38,7 @@ social:
   email: purged@noemail.noemail # change to your email address
   fediverse_handle: # fill in your fediverse handle. E.g. "@username@domain.com"
   links:
+      - https://github.com/purgedreality
     # The first element serves as the copyright owner's link
     # change to your Twitter homepage
     # change to your GitHub homepage
