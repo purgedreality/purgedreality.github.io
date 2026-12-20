@@ -1,0 +1,13 @@
+/* Small additions for WordPress content and the controls retained from Chirpy. */
+.mode-menu { position: relative; }
+.mode-menu.open .dropdown-menu { display: block; }
+#post-list .card-title { font-size: 1.35rem; }
+#post-list .card-text p { margin-bottom: 0; }
+#post-list .categories a { color: inherit; }
+.content img { max-width: 100%; height: auto; }
+.content .wp-block-image { margin: 1.5rem 0; }
+.content .wp-block-image img { border-radius: .35rem; }
+#archives ul, #categories ul { list-style: none; padding-left: 0; }
+#archives li, #categories li { padding: .45rem 0; }
+#tags a { display: inline-block; margin: .5rem; }
+.dynamic-title { margin: 0 0 1.5rem; }
